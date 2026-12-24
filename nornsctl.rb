@@ -5,21 +5,21 @@
 class Nornsctl < Formula
   desc "CLI for the Norns durable agent runtime"
   homepage "https://github.com/nornscode/nornsctl"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.0/nornsctl_darwin_amd64.tar.gz"
-      sha256 "ed23fb54f208b84020b96339fb12b07df31f7eaca7164e408d3658ab260a6848"
+      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.1/nornsctl_darwin_amd64.tar.gz"
+      sha256 "0ea078c3bbaa73beb9e7de613e0dc7b2e36dc9053c4f01489e432707bdca49fb"
 
       define_method(:install) do
         bin.install "nornsctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.0/nornsctl_darwin_arm64.tar.gz"
-      sha256 "efae22cb2ef3332fcce5ad96a7ff8a3153a7acf26838c8cf8f7cbdffb635b8ab"
+      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.1/nornsctl_darwin_arm64.tar.gz"
+      sha256 "a32130cadfbd2307e2369e49786052b0e94eb23353ba0c4ee1affd750feacaa8"
 
       define_method(:install) do
         bin.install "nornsctl"
@@ -29,15 +29,15 @@ class Nornsctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.0/nornsctl_linux_amd64.tar.gz"
-      sha256 "5806cd5df49f248ece431a129216a27636bc33da7ecae5513f1f4a5f66058b0c"
+      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.1/nornsctl_linux_amd64.tar.gz"
+      sha256 "faf4f85a95a2248644af24dce524ad1829d5985e5eedfe5b81aa1b822f197d40"
       define_method(:install) do
         bin.install "nornsctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.0/nornsctl_linux_arm64.tar.gz"
-      sha256 "07e84e838aaa779ab89fb1cda5b4d28fc0606c5be232bf72b3cbe04356b6a03e"
+      url "https://github.com/nornscode/nornsctl/releases/download/v0.5.1/nornsctl_linux_arm64.tar.gz"
+      sha256 "dbfbc12ca40cc3abba14f84bee7618b8a0a862ced4b1dd1d3ae87cfed61576ef"
       define_method(:install) do
         bin.install "nornsctl"
       end
